@@ -1,0 +1,57 @@
+LICENCIA DE USO PROPIETARIA
+
+Argi SMS, de Argi App Suite
+Copyright (c) 2026 Argi Soft Technology. Todos los derechos reservados.
+Titular: Raúl Bustos, Argi Soft Technology, Guayaquil, Ecuador.
+
+Este repositorio y todo lo que contiene (el código fuente de Kotlin y de Java, el código nativo
+en C y en C++, los recursos, las imágenes, los textos y la documentación) son propiedad del
+titular y están protegidos por las leyes de propiedad intelectual y por los tratados
+internacionales que las amparan.
+
+1. No es software libre
+
+Este código se publica para que sea visible y para que el titular pueda trabajar con él, no para
+que cualquiera lo use. No es código abierto y este archivo no concede ninguna licencia de código
+abierto, ni expresa ni implícita.
+
+2. Queda prohibido sin autorización escrita
+
+Sobre todo o parte de este código, nadie puede:
+
+  a) copiarlo, reproducirlo ni descargarlo para usarlo en otro proyecto;
+  b) modificarlo ni crear obras derivadas;
+  c) distribuirlo, publicarlo, sublicenciarlo, venderlo, alquilarlo ni cederlo;
+  d) incorporarlo a otro programa, aplicación o servicio, propio o ajeno;
+  e) hacer ingeniería inversa, descompilarlo ni desensamblarlo, salvo en los casos en que la ley
+     lo permita de forma imperativa;
+  f) quitar, ocultar o cambiar los avisos de autoría, de copyright o de licencia.
+
+3. Permisos
+
+Cualquier uso distinto de leer el código necesita autorización previa y por escrito del titular.
+Para pedirla, dirigirse a Argi Soft Technology.
+
+4. Marcas
+
+«Argi», «Argi Launcher», «Argi SMS», «Argi App Suite» y el logotipo de Argi son marcas del titular. Este
+archivo no concede derecho alguno sobre ellas.
+
+5. Componentes de terceros
+
+El proyecto incluye TweetNaCl (argi-native/src/tweetnacl.c y argi-native/include/tweetnacl.h),
+que es de dominio público y conserva sus propias condiciones. Las bibliotecas de Android, Kotlin
+y Gradle que usa la compilación tienen sus propias licencias y no se ven afectadas por este
+archivo.
+
+6. Sin garantía
+
+El software se entrega tal cual, sin garantía de ninguna clase, ni expresa ni implícita,
+incluidas, sin carácter limitativo, las de comerciabilidad, idoneidad para un fin concreto y no
+infracción. El titular no responde de ningún daño derivado del uso o de la imposibilidad de uso
+de este software.
+
+7. Terminación
+
+El incumplimiento de cualquiera de estas condiciones termina de pleno derecho la autorización que
+el titular hubiera concedido, sin necesidad de aviso.
